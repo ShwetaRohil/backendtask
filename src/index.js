@@ -1,0 +1,11 @@
+import express from "express";
+import citiesRouter from "./routes.js";
+
+const app = express();
+const PORT = process.env.PORT || 3000;
+
+app.use("/cities", citiesRouter);
+
+app.listen(PORT, () => {
+  console.log(`Server running on http://localhost:${PORT}`);
+});

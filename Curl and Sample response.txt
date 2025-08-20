@@ -1,0 +1,5 @@
+curl --location 'http://localhost:3000/cities?country=PL&page=1&limit=10'
+
+
+
+{"country":"PL","page":1,"total":5,"cities":[{"name":"Warsaw","pollution":58.2,"description":"Capital and largest city of Poland"},{"name":"Warsaw ","pollution":58,"description":"Capital and largest city of Poland"},{"name":"Lublin","pollution":55.1,"description":"City in Lublin Voivodeship, Poland"},{"name":"Nowa Huta","pollution":53.2,"description":"Former district of Krakow, Poland"},{"name":"Katowice","pollution":52.8,"description":"City with Powiat Rights in Silesian Voivodeship, Poland"}]}
